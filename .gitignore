@@ -1,0 +1,10 @@
+.venv/
+chest_xray/
+test/
+train/
+val/
+*.pt
+*.pth
+*.ckpt
+__pycache__/
+*.zip
